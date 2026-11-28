@@ -37,24 +37,7 @@ Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering stude
 
 <br clear="right"/>
 
-```python
-class HariHaran:
-    def __init__(self):
-        self.role       = "AI & ML Enthusiast | Full Stack Developer"
-        self.education  = "B.E. CSE (AI & ML), KIT Coimbatore"
-        self.batch      = 2028
-        self.interests  = ["Machine Learning", "Generative AI", "Full Stack"]
-        self.leadership = "Department Joint Secretary, AI & ML"
-
-    def goal(self) -> str:
-        return ("To transform ideas into meaningful solutions through "
-                "technology, creativity, and continuous learning.")
-
-    def daily_loop(self):
-        while True:
-            for step in ("Code", "Learn", "Build"):
-                yield step
-```
+> 🎯 **My Goal:** To transform ideas into meaningful solutions through technology, creativity, and continuous learning.
 
 <!-- ===================== TECH STACK ===================== -->
 
