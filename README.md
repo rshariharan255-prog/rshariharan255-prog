@@ -1,158 +1,171 @@
 
-<!-- ====================================================== -->
-<!--                 HARI HARAN | PROFILE                   -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+<!--                    HEADER                             -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-# HARI HARAN
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hari%20Haran&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Enthusiast%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-### `AI & ML ENGINEER IN PROGRESS` · `FULL STACK DEVELOPER`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Full+Stack+Development;Building+Ideas+into+Reality;Always+Learning+Something+New!" />
 
-**Building intelligent solutions. Turning ideas into reality.**
+<br/><br/>
 
-[LinkedIn](https://www.linkedin.com/in/hariharan-rs-6852ab331/) · [GitHub](https://github.com/rshariharan255-prog)
+<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-📍 Coimbatore, Tamil Nadu, India
+<a href="https://github.com/rshariharan255-prog">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=rshariharan255-prog&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## `01` — About Me
+<!-- ===================================================== -->
+<!--                    ABOUT ME                           -->
+<!-- ===================================================== -->
 
-Hello! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
+## 💫 About Me
 
-I'm passionate about developing intelligent applications, exploring emerging technologies, and building practical solutions that solve real-world problems.
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-```python
-class HariHaran:
+Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning** at KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore.
 
-    def __init__(self):
-        self.name = "Hari Haran"
-        self.education = "B.E. CSE (AI & ML)"
-        self.college = "KIT, Coimbatore"
-        self.graduation = 2028
+- 🎓 AI & ML Undergraduate | 2028 Batch
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 💻 Exploring Full Stack Development
+- 🚀 Building practical technology-driven projects
+- 🌱 Continuously learning new tools and technologies
+- 🏆 Special Jury's Choice Award – Buildathon
+- 🤝 Interested in collaboration and innovative ideas
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Full Stack Development",
-            "Generative AI",
-            "Problem Solving"
-        ]
+**My Goal:** To transform ideas into meaningful solutions through technology, creativity, and continuous learning.
 
-        self.current_goal = "Become an industry-ready developer"
-
-    def introduce(self):
-        return "Always learning. Always building."
-```
+<br clear="right"/>
 
 ---
 
-## `02` — Technical Arsenal
+<!-- ===================================================== -->
+<!--                    TECH STACK                         -->
+<!-- ===================================================== -->
 
-### Programming Languages
+## 🛠️ Technical Skills
 
-`C` `C++` `Java` `Python` `JavaScript` `TypeScript`
+### 👨‍💻 Programming Languages
 
-### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts"/>
+</p>
 
-`HTML5` `CSS3` `React.js` `Next.js`
+### 🌐 Frontend Development
 
-### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs"/>
+</p>
 
-`FastAPI` `Flask` `Node.js` `Express.js` `NestJS` `JWT`
+### ⚙️ Backend Development
 
-### Database & Cloud
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,nestjs"/>
+</p>
 
-`MongoDB` `MySQL` `PostgreSQL` `Supabase` `Vercel`
+### 🗄️ Databases
 
-### AI / Machine Learning
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase"/>
+</p>
 
-`PyTorch` `TensorFlow` `Scikit-learn` `OpenCV` `NumPy` `Pandas` `SciPy` `Matplotlib`
+### 🧠 AI & Machine Learning
 
-### Development Tools
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv"/>
+</p>
 
-`Git` `GitHub` `VS Code` `Postman` `Playwright` `Windows Terminal`
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,windows"/>
+</p>
 
 ---
 
-## `03` — Featured Projects
+<!-- ===================================================== -->
+<!--                    PROJECTS                           -->
+<!-- ===================================================== -->
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### 01. ShelfWatch
+### 🛒 ShelfWatch
 
 **AI-Powered Supermarket Assistant**
 
-An intelligent system that processes supplier manifest PDFs and identifies product batches requiring immediate attention.
+- Extracts information from supplier manifest PDFs.
+- Identifies batches requiring urgent attention.
+- Combines expiry urgency scoring with Machine Learning.
+- Helps reduce food waste and improve FIFO compliance.
 
-**Key Features**
-- PDF manifest extraction.
-- Expiry urgency calculation.
-- Dual-head Random Forest prediction.
-- Top-four urgent batch identification.
-- FIFO compliance support.
-
-`Python` `Random Forest` `Machine Learning`
+**Tech Stack:** Python, Random Forest, Machine Learning
 
 </td>
-<td width="50%" valign="top">
 
-### 02. AI Meeting Assistant
+<td width="50%">
 
-**Intelligent Meeting Analysis**
+### 🤖 AI Meeting Assistant
 
-An AI-powered application that transforms meeting recordings into useful and structured information.
+**Intelligent Meeting Analysis System**
 
-**Key Features**
-- Audio transcription.
-- Automatic meeting summaries.
-- Action item extraction.
-- Context-based question answering.
-- Meeting data storage.
+- Converts meeting recordings into transcripts.
+- Generates meeting summaries.
+- Extracts important action items.
+- Supports question answering based on meetings.
 
-`Python` `FastAPI` `Whisper` `Ollama` `MongoDB`
+**Tech Stack:** Python, FastAPI, Whisper, Ollama, MongoDB
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### 03. Face Mask Detection
+### 😷 Face Mask Detection
 
-**Computer Vision Application**
+**Computer Vision Project**
 
-A computer vision project designed to identify whether a person is wearing a face mask.
+- Detects whether a person is wearing a face mask.
+- Uses image processing and computer vision.
+- Explores practical applications of AI.
 
-**Key Features**
-- Image processing.
-- Face detection.
-- Mask classification.
-- Real-world computer vision application.
-
-`Python` `OpenCV` `Machine Learning`
+**Tech Stack:** Python, OpenCV, Machine Learning
 
 </td>
-<td width="50%" valign="top">
 
-### 04. Full Stack Applications
+<td width="50%">
 
-**Modern Web Development**
+### 💻 Full Stack Applications
 
-Developing web applications with responsive interfaces, backend APIs and database integration.
+**Web Development Projects**
 
-**Key Features**
-- Frontend development.
-- REST API development.
-- Authentication.
-- Database integration.
-- Application testing.
+- Building responsive user interfaces.
+- Developing backend APIs.
+- Working with database integration.
+- Exploring modern web technologies.
 
-`React` `Next.js` `TypeScript` `MongoDB`
+**Tech Stack:** React, Next.js, TypeScript, MongoDB
 
 </td>
 </tr>
@@ -160,83 +173,90 @@ Developing web applications with responsive interfaces, backend APIs and databas
 
 ---
 
-## `04` — Experience & Achievements
+<!-- ===================================================== -->
+<!--                    ACHIEVEMENTS                       -->
+<!-- ===================================================== -->
 
-| Category | Achievement |
-|:--|:--|
-| 🏆 Recognition | Special Jury's Choice Award – KIT Buildathon |
-| 💼 Experience | Full Stack Intern – DigiSailor |
-| 🤖 Technical | Hands-on multi-agent development experience |
-| 🤝 Leadership | Department Joint Secretary – AI & ML |
-| 💻 Coding | Regular practice in Data Structures and Algorithms |
+## 🏆 Achievements & Recognition
+
+- 🥇 **Special Jury's Choice Award** – KIT Buildathon.
+- 🤖 Hands-on experience building multi-agent solutions.
+- 👨‍💻 Full Stack Development Internship – DigiSailor.
+- 📚 Continuously strengthening problem-solving and DSA skills.
+- 🤝 Department Joint Secretary – AI & ML.
 
 ---
 
-## `05` — GitHub Performance
+<!-- ===================================================== -->
+<!--                    GITHUB STATS                       -->
+<!-- ===================================================== -->
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-### My Developer Activity
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rshariharan255-prog&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-| Metric | Explore |
-|:--|:--|
-| 📊 GitHub Overview | [View GitHub Profile](https://github.com/rshariharan255-prog) |
-| 📈 Contributions | [Contribution History](https://github.com/rshariharan255-prog?tab=overview) |
-| 📁 Repositories | [Explore My Projects](https://github.com/rshariharan255-prog?tab=repositories) |
-| 📝 Coding Activity | [Contribution Graph](https://github.com/rshariharan255-prog/graphs/contributors) |
-| ⭐ Starred Projects | [My Stars](https://github.com/rshariharan255-prog?tab=stars) |
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=rshariharan255-prog&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rshariharan255-prog&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
 </div>
 
 ---
 
-## `06` — Currently Exploring
+<!-- ===================================================== -->
+<!--                CONTRIBUTION GRAPH                     -->
+<!-- ===================================================== -->
 
-```text
-[01] Deep Learning & Neural Networks
-[02] Generative AI & Large Language Models
-[03] Retrieval Augmented Generation (RAG)
-[04] Advanced Full Stack Development
-[05] Data Structures & Algorithms
-[06] AI-powered Real World Applications
-```
-
----
-
-## `07` — Beyond Coding
-
-- 💡 Interested in innovative problem-solving.
-- 🤝 Enjoy collaborating with development teams.
-- 📚 Enthusiastic about continuous learning.
-- 🎯 Focused on improving technical and communication skills.
-- 🚀 Interested in internship and development opportunities.
-
----
-
-## `08` — Let's Build Something Together
-
-I'm always open to connecting with developers, exploring new technologies, collaborating on interesting projects, and sharing ideas.
+## 📈 Contribution Activity
 
 <div align="center">
 
-### CONNECT WITH ME
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hariharan-rs-6852ab331/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/rshariharan255-prog)
-
-<br/>
-
-**"Dream. Develop. Deploy. Repeat."**
-
-*Thanks for visiting my profile!*
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rshariharan255-prog&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
 ---
 
+<!-- ===================================================== -->
+<!--                    CURRENT FOCUS                      -->
+<!-- ===================================================== -->
+
+## 🎯 Current Focus
+
+- 🧠 Deepening my knowledge of Machine Learning and Deep Learning.
+- ⚡ Improving Data Structures and Algorithms.
+- 🌐 Exploring scalable Full Stack applications.
+- 🤖 Learning about Generative AI and LLM applications.
+- 🚀 Building real-world projects and preparing for internships.
+
+---
+
+<!-- ===================================================== -->
+<!--                    CONNECT                            -->
+<!-- ===================================================== -->
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, learning new technologies, collaborating on projects, and exploring innovative ideas.
+
 <div align="center">
 
-<sub>Designed & maintained by Hari Haran · 2026</sub>
+<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/rshariharan255-prog">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💡 "Code. Learn. Build. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
 
 </div>
