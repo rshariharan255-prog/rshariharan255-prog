@@ -1,30 +1,20 @@
-<!-- ===================== HEADER ===================== -->
+<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Hari Haran - AI and ML Enthusiast, Full Stack Developer"/>
+</div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:00D9FF&height=260&section=header&text=HARI%20HARAN&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=45&desc=AI%20%26%20ML%20Enthusiast%20%7C%20Full%20Stack%20Developer&descAlignY=68&descSize=18&stroke=00D9FF&strokeWidth=1" width="100%" alt="Hari Haran - AI and ML Enthusiast, Full Stack Developer"/>
+**[🔗 LinkedIn](https://www.linkedin.com/in/hariharan-rs-6852ab331/)**  •  **[🐙 GitHub](https://github.com/rshariharan255-prog)**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=%3E+Initializing+profile...;%3E+Loading+AI+%26+ML+modules...;%3E+Compiling+Full+Stack+skills...;%3E+Status%3A+Building+Ideas+into+Reality;%3E+Always+Learning+Something+New!" alt="Typing animation"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/rshariharan255-prog"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=rshariharan255-prog&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views"/>
-
-<br/><br/>
-
-[`About`](#-about-me) • [`Tech Arsenal`](#️-tech-arsenal) • [`Projects`](#-featured-projects) • [`Achievements`](#-achievements--recognition) • [`Analytics`](#-github-analytics) • [`Connect`](#-lets-connect)
+[`About`](#-about-me) • [`Tech Arsenal`](#️-tech-arsenal) • [`Projects`](#-featured-projects) • [`Achievements`](#-achievements--recognition) • [`Connect`](#-lets-connect)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:00D9FF,100:0F2027&height=3" width="100%" alt=""/>
+---
 
 <!-- ===================== ABOUT ME ===================== -->
 
 ## 💫 About Me
-
-<img align="right" alt="Coding animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning** at KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore.
 
@@ -35,7 +25,9 @@ Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering stude
 - 🌱 Continuously learning new tools and technologies
 - 🤝 Interested in collaboration and innovative ideas
 
-<br clear="right"/>
+<div align="center">
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: third-year AI and ML student focused on Machine Learning, Generative AI and Full Stack"/>
+</div>
 
 > 🎯 **My Goal:** To transform ideas into meaningful solutions through technology, creativity, and continuous learning.
 
@@ -44,23 +36,7 @@ Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering stude
 ## 🛠️ Tech Arsenal
 
 <div align="center">
-
-| Domain | Technologies |
-|:---:|:---:|
-| 👨‍💻 **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="C, C++, Java, Python, JavaScript, TypeScript"/> |
-| 🌐 **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" alt="HTML, CSS, React, Next.js"/> |
-| ⚙️ **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,nestjs" alt="FastAPI, Node.js, Express, Flask, NestJS"/> |
-| 🗄️ **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" alt="MongoDB, MySQL, PostgreSQL, Supabase"/> |
-| 🧠 **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="PyTorch, TensorFlow, OpenCV"/> |
-| 🔧 **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,windows" alt="Git, GitHub, VS Code, Postman, Vercel, Windows"/> |
-
-<br/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib"/>
-
+<img src="./assets/skills.svg" width="100%" alt="Skills: C, C++, Java, Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, FastAPI, Node.js, Express, Flask, NestJS, MongoDB, MySQL, PostgreSQL, Supabase, PyTorch, TensorFlow, OpenCV, NumPy, Pandas, Scikit-Learn, Matplotlib, Git, GitHub, VS Code, Postman, Vercel, Windows"/>
 </div>
 
 <!-- ===================== PROJECTS ===================== -->
@@ -157,37 +133,11 @@ flowchart LR
 ## 🏆 Achievements & Recognition
 
 <div align="center">
-
-| 🏅 | Highlight |
-|:---:|:---|
-| 🥇 | **Special Jury's Choice Award**, KIT Buildathon |
-| 💼 | **Full Stack Development Internship**, DigiSailor |
-| 🤝 | **Department Joint Secretary**, AI & ML |
-| 🤖 | Hands-on experience building **multi-agent solutions** |
-| 📚 | Continuously strengthening **problem-solving and DSA** skills |
-
+<img src="./assets/achievements.svg" width="100%" alt="Special Jury's Choice Award at KIT Buildathon; Full Stack Development Internship at DigiSailor; Department Joint Secretary, AI and ML"/>
 </div>
 
-<!-- ===================== GITHUB ANALYTICS ===================== -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rshariharan255-prog&theme=tokyonight" alt="Profile details"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rshariharan255-prog&theme=tokyonight" alt="GitHub stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rshariharan255-prog&theme=tokyonight" alt="Repositories per language"/>
-
-<br/><br/>
-
-<img width="60%" src="https://streak-stats.demolab.com/?user=rshariharan255-prog&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rshariharan255-prog&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
-
-</div>
+- 🤖 Hands-on experience building multi-agent solutions.
+- 📚 Continuously strengthening problem-solving and DSA skills.
 
 <!-- ===================== CONTRIBUTION SNAKE =====================
      Setup: add .github/workflows/snake.yml, run it once from the
@@ -208,18 +158,11 @@ flowchart LR
 
 ## 🎯 Current Focus
 
-```yaml
-learning:
-  - Machine Learning and Deep Learning (going deeper)
-  - Generative AI and LLM applications
-improving:
-  - Data Structures and Algorithms
-exploring:
-  - Scalable Full Stack applications
-mission:
-  - Building real-world projects
-  - Preparing for internships
-```
+- 🧠 Deepening my knowledge of Machine Learning and Deep Learning.
+- ⚡ Improving Data Structures and Algorithms.
+- 🌐 Exploring scalable Full Stack applications.
+- 🤖 Learning about Generative AI and LLM applications.
+- 🚀 Building real-world projects and preparing for internships.
 
 <!-- ===================== CONNECT ===================== -->
 
@@ -229,13 +172,10 @@ mission:
 
 I'm always interested in connecting with developers, learning new technologies,<br/>collaborating on projects, and exploring innovative ideas.
 
-<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://github.com/rshariharan255-prog"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub"/></a>
+**[🔗 LinkedIn](https://www.linkedin.com/in/hariharan-rs-6852ab331/)**  •  **[🐙 GitHub](https://github.com/rshariharan255-prog)**
 
-<br/><br/>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Code.+Learn.+Build.+Repeat." alt="Code. Learn. Build. Repeat."/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=130&section=footer" width="100%" alt=""/>
-
+<div align="center">
+<img src="./assets/footer.svg" width="100%" alt="Code. Learn. Build. Repeat."/>
 </div>
