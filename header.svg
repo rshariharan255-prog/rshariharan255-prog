@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Hari Haran - AI and ML Enthusiast, Full Stack Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0F2027"><animate attributeName="stop-color" values="#0F2027;#141E30;#0F2027" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="0.5" stop-color="#203A43"><animate attributeName="stop-color" values="#203A43;#243B55;#203A43" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#2C5364"><animate attributeName="stop-color" values="#2C5364;#1f4068;#2C5364" dur="10s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#00D9FF"/><stop offset="0.7" stop-color="#A78BFA"/><stop offset="1" stop-color="#ffffff"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="7s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="blob"><stop offset="0" stop-color="#00D9FF" stop-opacity="0.35"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/>
+<circle cx="200" cy="120" r="190" fill="url(#blob)"><animate attributeName="cx" values="200;420;200" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="1000" cy="200" r="200" fill="url(#blob)" opacity="0.7"><animate attributeName="cx" values="1000;780;1000" dur="14s" repeatCount="indefinite"/></circle>
+<text x="90" y="90" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">&lt;/&gt;
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="0s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="0s" repeatCount="indefinite"/></text>
+<text x="1090" y="70" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">{ }
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="1.2s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="1.2s" repeatCount="indefinite"/></text>
+<text x="150" y="150" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">01
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="2.1s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="2.1s" repeatCount="indefinite"/></text>
+<text x="1110" y="240" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">AI
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="0.6s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="0.6s" repeatCount="indefinite"/></text>
+<text x="330" y="60" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">def
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="1.8s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="1.8s" repeatCount="indefinite"/></text>
+<text x="850" y="100" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">ML
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="2.6s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="2.6s" repeatCount="indefinite"/></text>
+<text x="610" y="42" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">()
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="0.9s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="0.9s" repeatCount="indefinite"/></text>
+<text x="60" y="200" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">#
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="1.5s" repeatCount="indefinite"/></text>
+<text x="1130" y="160" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">=&gt;
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="2.2s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="2.2s" repeatCount="indefinite"/></text>
+<text x="130" y="290" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">[ ]
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="0.3s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="0.3s" repeatCount="indefinite"/></text>
+<text x="1080" y="285" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="26" fill="#00D9FF" opacity="0.2" text-anchor="middle">py
+<animate attributeName="opacity" values="0.08;0.5;0.08" dur="6s" begin="3.0s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="6s" begin="3.0s" repeatCount="indefinite"/></text>
+
+<g filter="url(#glow)">
+<text x="600" y="150" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="10" fill="url(#nm)" opacity="0">HARI HARAN
+<animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 24" to="0 0" dur="1.2s" fill="freeze"/></text>
+</g>
+<line x1="420" y1="178" x2="780" y2="178" stroke="#00D9FF" stroke-width="3" stroke-linecap="round" stroke-dasharray="360" stroke-dashoffset="360">
+<animate attributeName="stroke-dashoffset" from="360" to="0" dur="1.4s" begin="0.6s" fill="freeze"/></line>
+<circle r="5" cy="178" fill="#fff" opacity="0"><animate attributeName="cx" values="420;780;420" dur="5s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5s" begin="2s" repeatCount="indefinite"/></circle>
+<text x="600" y="226" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="600" letter-spacing="2" fill="#00D9FF" opacity="0">AI &amp; ML Enthusiast  •  Full Stack Developer
+<animate attributeName="opacity" from="0" to="1" dur="1s" begin="1.2s" fill="freeze"/></text>
+<text x="600" y="262" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" fill="#b8c7d3" opacity="0">KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore
+<animate attributeName="opacity" from="0" to="0.9" dur="1s" begin="1.8s" fill="freeze"/></text>
+<g transform="translate(0,288)">
+<path d="M0 22 Q150 -8 300 22 T600 22 T900 22 T1200 22 T1500 22 T1800 22 T2100 22 T2400 22 V120 H0 Z" fill="#2C5364" opacity="0.55"><animateTransform attributeName="transform" type="translate" from="-600 6" to="0 6" dur="14s" repeatCount="indefinite"/></path>
+<path d="M0 22 Q150 -8 300 22 T600 22 T900 22 T1200 22 T1500 22 T1800 22 T2100 22 T2400 22 V120 H0 Z" fill="#00D9FF" opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite"/></path>
+</g>
+</svg>

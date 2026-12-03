@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="Highlights"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.0s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+<rect x="0.0" y="6" width="230" height="104" rx="16" fill="#0d1117" stroke="#1f2a37" stroke-width="2"/>
+<rect x="20.0" y="6" width="60" height="4" rx="2" fill="#00D9FF"/>
+<text x="115.0" y="55" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#00D9FF">B.E. CSE</text>
+<text x="115.0" y="83" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#9aa7b4">AI &amp; ML · 3rd Year</text></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.25s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" begin="0.25s" repeatCount="indefinite"/>
+<rect x="256.7" y="6" width="230" height="104" rx="16" fill="#0d1117" stroke="#1f2a37" stroke-width="2"/>
+<rect x="276.7" y="6" width="60" height="4" rx="2" fill="#00D9FF"/>
+<text x="371.7" y="55" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#00D9FF">Class of 2028</text>
+<text x="371.7" y="83" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#9aa7b4">KIT, Coimbatore</text></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.5s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+<rect x="513.3" y="6" width="230" height="104" rx="16" fill="#0d1117" stroke="#1f2a37" stroke-width="2"/>
+<rect x="533.3" y="6" width="60" height="4" rx="2" fill="#00D9FF"/>
+<text x="628.3" y="55" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#00D9FF">Jury's Choice</text>
+<text x="628.3" y="83" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#9aa7b4">Buildathon Award</text></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.75s" fill="freeze"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" begin="0.75s" repeatCount="indefinite"/>
+<rect x="770.0" y="6" width="230" height="104" rx="16" fill="#0d1117" stroke="#1f2a37" stroke-width="2"/>
+<rect x="790.0" y="6" width="60" height="4" rx="2" fill="#00D9FF"/>
+<text x="885.0" y="55" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#00D9FF">Intern</text>
+<text x="885.0" y="83" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#9aa7b4">Full Stack · DigiSailor</text></g></g>
+</svg>

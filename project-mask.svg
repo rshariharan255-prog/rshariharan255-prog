@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250" role="img" aria-label="Face Mask Detection">
+<defs><linearGradient id="bgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#16202b"/></linearGradient></defs>
+<rect x="2" y="2" width="476" height="246" rx="18" fill="url(#bgc)" stroke="#1f2a37" stroke-width="2"/>
+<rect x="2" y="2" width="476" height="246" rx="18" fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="22 78">
+<animate attributeName="stroke-dashoffset" from="0" to="-100" dur="5s" repeatCount="indefinite"/></rect>
+<text x="28" y="50" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">Face Mask Detection</text>
+<text x="28" y="76" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#34D399" letter-spacing="1">COMPUTER VISION PROJECT</text>
+<circle cx="34" cy="113" r="3.5" fill="#34D399"/><text x="48" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">Detects mask / no-mask in images</text>
+<circle cx="34" cy="143" r="3.5" fill="#34D399"/><text x="48" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">Image processing with OpenCV</text>
+<circle cx="34" cy="173" r="3.5" fill="#34D399"/><text x="48" y="178" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">Practical real-world AI use case</text>
+
+<line x1="28" y1="204" x2="452" y2="204" stroke="#1f2a37" stroke-width="1.5"/>
+<text x="28" y="230" font-family="'Fira Code','Courier New',Consolas,monospace" font-size="13" fill="#8b98a5">Python · OpenCV · Machine Learning</text>
+</svg>
