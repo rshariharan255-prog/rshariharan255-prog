@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.png" alt="Hari Haran - AI & ML Enthusiast | Full Stack Developer" width="100%"/>
+<img src="banner.png" alt="Hari Haran - AI & ML Enthusiast | Full Stack Developer" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Full+Stack+Development;Building+Ideas+into+Reality;Always+Learning+Something+New!" alt="Typing animation"/>
 
