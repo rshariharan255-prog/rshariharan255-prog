@@ -159,24 +159,19 @@ Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering stude
 
 ## 📊 GitHub Statistics
 
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rshariharan255-prog&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=rshariharan255-prog&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=rshariharan255-prog&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rshariharan255-prog&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img src="https://ghchart.rshah.org/00D9FF/rshariharan255-prog" width="90%" alt="Contribution graph"/>
 
 </div>
 
 ---
-
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rshariharan255-prog&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
-</div>
 
 ---
 
