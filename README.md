@@ -1,165 +1,69 @@
-<!-- ===================================================== -->
-<!--                    HEADER                             -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="banner.png" alt="Hari Haran - AI & ML Enthusiast | Full Stack Developer" width="100%"/>
+<img src="./assets/header.svg" alt="Hari Haran - AI & ML Enthusiast | Full Stack Developer" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Full+Stack+Development;Building+Ideas+into+Reality;Always+Learning+Something+New!" alt="Typing animation"/>
+<img src="./assets/typing.svg" alt="Artificial Intelligence & Machine Learning | Full Stack Development" width="80%"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/rshariharan255-prog"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://komarev.com/ghpvc/?username=rshariharan255-prog&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/rshariharan255-prog">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=rshariharan255-prog&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views"/>
+<img src="./assets/highlights.svg" alt="Highlights" width="90%"/>
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" width="90%" alt=""/></div>
 
 ## 💫 About Me
 
 Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning** at KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore.
 
-- 🎓 AI & ML Undergraduate | 2028 Batch
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Exploring Full Stack Development
-- 🚀 Building practical technology-driven projects
-- 🌱 Continuously learning new tools and technologies
+- 🤖 Passionate about Artificial Intelligence and Machine Learning
+- 💻 Building full stack web applications
+- 🚀 Creating practical, technology-driven projects
 - 🏆 Special Jury's Choice Award – Buildathon
 - 🤝 Open to collaboration and innovative ideas
 
-**My Goal:** To transform ideas into meaningful solutions through technology, creativity, and continuous learning.
+> **My Goal:** To transform ideas into meaningful solutions through technology, creativity, and continuous learning.
 
----
+<div align="center"><img src="./assets/divider.svg" width="90%" alt=""/></div>
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="Programming languages"/>
-</p>
+<div align="center">
+<img src="./assets/skills.svg" alt="Technical skills" width="90%"/>
+</div>
 
-### 🌐 Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs" alt="Frontend"/>
-</p>
-
-### ⚙️ Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask" alt="Backend"/>
-</p>
-
-### 🗄️ Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" alt="Databases"/>
-</p>
-
-### 🧠 AI & Machine Learning
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and ML frameworks"/>
-</p>
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib"/>
-</p>
-
-### 🔧 Tools & Platforms
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,windows" alt="Tools"/>
-</p>
-
----
+<div align="center"><img src="./assets/divider.svg" width="90%" alt=""/></div>
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🛒 ShelfWatch
-**AI-Powered Supermarket Assistant**
+<a href="https://github.com/rshariharan255-prog/REPO-NAME"><img src="./assets/project-shelfwatch.svg" alt="ShelfWatch" width="48%"/></a>
+<a href="https://github.com/rshariharan255-prog/REPO-NAME"><img src="./assets/project-meeting.svg" alt="AI Meeting Assistant" width="48%"/></a>
+<a href="https://github.com/rshariharan255-prog/REPO-NAME"><img src="./assets/project-mask.svg" alt="Face Mask Detection" width="48%"/></a>
+<a href="https://github.com/rshariharan255-prog/REPO-NAME"><img src="./assets/project-fullstack.svg" alt="Full Stack Applications" width="48%"/></a>
 
-- Extracts information from supplier manifest PDFs.
-- Flags batches that need urgent attention.
-- Combines expiry urgency scoring with Machine Learning.
-- Helps reduce food waste and improve FIFO compliance.
+</div>
 
-**Tech Stack:** `Python` `Random Forest` `Machine Learning`
+<div align="center"><img src="./assets/divider.svg" width="90%" alt=""/></div>
 
-🔗 [View Repository](https://github.com/rshariharan255-prog/REPO-NAME)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Meeting Assistant
-**Intelligent Meeting Analysis System**
-
-- Converts meeting recordings into transcripts.
-- Generates meeting summaries.
-- Extracts important action items.
-- Supports question answering based on meetings.
-
-**Tech Stack:** `Python` `FastAPI` `Whisper` `Ollama` `MongoDB`
-
-🔗 [View Repository](https://github.com/rshariharan255-prog/REPO-NAME)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 😷 Face Mask Detection
-**Computer Vision Project**
-
-- Detects whether a person is wearing a face mask.
-- Uses image processing and computer vision.
-- Explores practical applications of AI.
-
-**Tech Stack:** `Python` `OpenCV` `Machine Learning`
-
-🔗 [View Repository](https://github.com/rshariharan255-prog/REPO-NAME)
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 Full Stack Applications
-**Web Development Projects**
-
-- Responsive user interfaces.
-- Backend APIs with database integration.
-- Exploring modern web technologies.
-
-**Tech Stack:** `React` `Next.js` `TypeScript` `MongoDB`
-
-🔗 [View Repository](https://github.com/rshariharan255-prog/REPO-NAME)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏆 Achievements & Recognition
+## 🏆 Achievements
 
 - 🥇 **Special Jury's Choice Award** – KIT Buildathon
 - 🤖 Hands-on experience building multi-agent solutions
 - 👨‍💻 Full Stack Development Internship – DigiSailor
-- 📚 Continuously strengthening problem-solving and DSA skills
 - 🤝 Department Joint Secretary – AI & ML
+- 📚 Continuously strengthening problem-solving and DSA skills
 
----
+<div align="center"><img src="./assets/divider.svg" width="90%" alt=""/></div>
 
-## 📊 GitHub Statistics
-
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -171,35 +75,23 @@ Hi! I'm **Hari Haran**, a third-year B.E. Computer Science and Engineering stude
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" width="90%" alt=""/></div>
 
----
+## 🎯 Currently Focusing On
 
-## 🎯 Current Focus
-
-- 🧠 Deepening my knowledge of Machine Learning and Deep Learning
-- ⚡ Improving Data Structures and Algorithms
-- 🌐 Exploring scalable Full Stack applications
-- 🤖 Learning about Generative AI and LLM applications
-- 🚀 Building real-world projects and preparing for internships
-
----
-
-## 🤝 Let's Connect!
-
-I'm always interested in connecting with developers, learning new technologies, collaborating on projects, and exploring innovative ideas.
+- 🧠 Machine Learning and Deep Learning
+- ⚡ Data Structures and Algorithms
+- 🌐 Scalable full stack applications
+- 🤖 Generative AI and LLM applications
+- 🚀 Real-world projects and internships
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/rshariharan255-prog">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<br/>
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/hariharan-rs-6852ab331/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/rshariharan255-prog"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-### 💡 "Code. Learn. Build. Repeat."
+<img src="./assets/footer.svg" alt="Code. Learn. Build. Repeat." width="100%"/>
 
 </div>
